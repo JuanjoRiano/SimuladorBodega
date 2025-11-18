@@ -1,0 +1,7 @@
+# Dependencias del Simulador de Bodega
+# Python 3.8+
+
+# tkinter viene incluido con Python, no necesita instalación adicional
+
+# Para desarrollo y pruebas (opcionales)
+# unittest viene incluido con Python
